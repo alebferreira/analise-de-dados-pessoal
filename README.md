@@ -1,4 +1,10 @@
 # analise-de-dados-pessoal
-git add .
-git commit -m "adiciona notebook de análise inicial"
-git push origin main
+python -m venv venv
+# Ativar ambiente:
+# Windows:
+venv\Scripts\activate
+# Mac/Linux:
+source venv/bin/activate
+pip install jupyter pandas matplotlib seaborn scikit-learn numpy openpyxl
+
+
