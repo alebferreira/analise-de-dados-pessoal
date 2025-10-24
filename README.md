@@ -6,5 +6,7 @@ venv\Scripts\activate
 # Mac/Linux:
 source venv/bin/activate
 pip install jupyter pandas matplotlib seaborn scikit-learn numpy openpyxl
+mkdir notebooks
+jupyter notebook
 
 
